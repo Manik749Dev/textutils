@@ -1,1 +1,1 @@
-jkbjhbhjbhgit add <div className=""></div>
+this is text file test.js in component folder
